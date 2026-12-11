@@ -170,7 +170,7 @@ ul {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 0.85rem;
+  gap: 1.5rem;
   flex-shrink: 0;
 }
 
