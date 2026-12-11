@@ -175,7 +175,7 @@ ul {
 }
 
 .brand-monogram {
-  width: 46px;
+  width: 80px;
   height: 46px;
   background: linear-gradient(135deg, var(--navy-900) 0%, var(--navy-800) 100%);
   border-radius: var(--radius-sm);
